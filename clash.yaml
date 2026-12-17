@@ -14,7 +14,7 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: 01_HYSTERIA2_191_1228
+- name: 01_HYSTERIA2_191_2016
   type: hysteria2
   server: 62.210.70.191
   port: 33221
@@ -22,23 +22,23 @@ proxies:
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 02_HYSTERIA2_41_1228
+- name: 02_HYSTERIA2_194_2016
   type: hysteria2
-  server: 137.175.82.41
+  server: 38.174.184.194
   port: 35678
   password: dongtaiwang.com
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 03_HYSTERIA2_41_1228
+- name: 03_HYSTERIA2_195_2016
   type: hysteria2
-  server: 137.175.82.41
+  server: 38.174.184.195
   port: 25674
   password: dongtaiwang.com
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 04_HYSTERIA2_node_1228
+- name: 04_HYSTERIA2_node_2016
   type: hysteria2
   server: 2001:bc8:32d7:17b::4
   port: 22000
@@ -46,7 +46,7 @@ proxies:
   tls: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: 05_HYSTERIA2_node_1228
+- name: 05_HYSTERIA2_node_2016
   type: hysteria2
   server: 2001:bc8:32d7:17b::7
   port: 22000
@@ -59,20 +59,20 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
-  - 01_HYSTERIA2_191_1228
-  - 02_HYSTERIA2_41_1228
-  - 03_HYSTERIA2_41_1228
-  - 04_HYSTERIA2_node_1228
-  - 05_HYSTERIA2_node_1228
+  - 01_HYSTERIA2_191_2016
+  - 02_HYSTERIA2_194_2016
+  - 03_HYSTERIA2_195_2016
+  - 04_HYSTERIA2_node_2016
+  - 05_HYSTERIA2_node_2016
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
   proxies:
-  - 01_HYSTERIA2_191_1228
-  - 02_HYSTERIA2_41_1228
-  - 03_HYSTERIA2_41_1228
-  - 04_HYSTERIA2_node_1228
-  - 05_HYSTERIA2_node_1228
+  - 01_HYSTERIA2_191_2016
+  - 02_HYSTERIA2_194_2016
+  - 03_HYSTERIA2_195_2016
+  - 04_HYSTERIA2_node_2016
+  - 05_HYSTERIA2_node_2016
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 全球直连
